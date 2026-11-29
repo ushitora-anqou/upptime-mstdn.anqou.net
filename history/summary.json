@@ -4,15 +4,15 @@
     "url": "https://mstdn.anqou.net/health",
     "icon": "https://icons.duckduckgo.com/ip3/mstdn.anqou.net.ico",
     "slug": "mstdn-anqou-net",
-    "status": "down",
-    "uptime": "99.42%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.37%",
+    "status": "up",
+    "uptime": "99.38%",
+    "uptimeDay": "47.23%",
+    "uptimeWeek": "92.46%",
+    "uptimeMonth": "98.27%",
+    "uptimeYear": "98.22%",
     "time": 556,
-    "timeDay": 558,
-    "timeWeek": 536,
+    "timeDay": 535,
+    "timeWeek": 531,
     "timeMonth": 473,
     "timeYear": 532,
     "dailyMinutesDown": {
@@ -27,7 +27,9 @@
       "2026-07-20": 1298,
       "2026-07-21": 888,
       "2026-08-22": 23,
-      "2026-08-26": 30
+      "2026-08-26": 30,
+      "2026-11-29": 117,
+      "2026-11-28": 643
     }
   }
 ]
