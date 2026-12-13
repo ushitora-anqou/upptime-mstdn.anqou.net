@@ -6,9 +6,9 @@
     "slug": "mstdn-anqou-net",
     "status": "down",
     "uptime": "99.38%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.27%",
+    "uptimeDay": "96.85%",
+    "uptimeWeek": "99.55%",
+    "uptimeMonth": "98.16%",
     "uptimeYear": "98.22%",
     "time": 573,
     "timeDay": 6949,
@@ -30,7 +30,7 @@
       "2026-08-26": 30,
       "2026-11-29": 117,
       "2026-11-28": 643,
-      "2026-12-13": 0
+      "2026-12-13": 45
     }
   }
 ]
