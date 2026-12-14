@@ -1,7 +1,7 @@
 url: https://mstdn.anqou.net/health
-status: down
-code: 502
-responseTime: 4637
-lastUpdated: 2026-12-13T09:59:33.256Z
+status: up
+code: 200
+responseTime: 412
+lastUpdated: 2026-12-14T01:51:45.251Z
 startTime: 2023-03-17T14:38:58.000Z
 generator: Upptime <https://github.com/upptime/upptime>
